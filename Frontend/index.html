@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ResumeAI</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#analyzer">Resume Analyzer</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+            </ul>
+
+            <a href="#analyzer" class="nav-button">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Welcome Section -->
+    <main>
+        <section class="hero" id="home">
+            <h1>Build a Resume That Gets Noticed.</h1>
+
+            <p>
+                Analyze your resume, discover missing skills,
+                and prepare confidently for your next interview.
+            </p>
+
+            <a href="#analyzer" class="primary-button">
+                Analyze My Resume
+            </a>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works" id="how-it-works">
+            <h2>How ResumeAI Works</h2>
+
+            <div class="steps">
+                <div class="step-card">
+                    <h3>01. Upload Resume</h3>
+                    <p>Upload your existing resume.</p>
+                </div>
+
+                <div class="step-card">
+                    <h3>02. Analyze Skills</h3>
+                    <p>Compare your resume with the job description.</p>
+                </div>
+
+                <div class="step-card">
+                    <h3>03. Improve & Prepare</h3>
+                    <p>Get suggestions and interview preparation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Analyzer -->
+        <section class="analyzer" id="analyzer">
+            <h2>Start Your Resume Analysis</h2>
+
+            <label for="resume">Upload Your Resume</label>
+            <input type="file" id="resume"
+                accept=".pdf,.doc,.docx">
+
+            <label for="job-description">
+                Paste Job Description
+            </label>
+
+            <textarea id="job-description"
+                placeholder="Paste the job description here..."></textarea>
+
+            <button type="button" class="primary-button">
+                Analyze Resume
+            </button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>ResumeAI | Your Career Preparation Assistant</p>
+    </footer>
+
+</body>
+</html>
